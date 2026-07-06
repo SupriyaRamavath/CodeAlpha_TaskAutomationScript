@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+sample_files/PDFs/
+sample_files/Images/
+sample_files/Text Files/
+sample_files/Documents/
+sample_files/Spreadsheets/
+sample_files/Presentations/
+sample_files/Music/
+sample_files/Videos/
+sample_files/ZIP Files/
